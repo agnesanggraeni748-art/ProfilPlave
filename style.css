@@ -1,0 +1,79 @@
+/* Import Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap');
+
+/* Global Reset & Body Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #0a0a0a;
+    height: 100vh;
+    overflow: hidden; /* Penting untuk desain hero full-screen */
+    text-shadow: 2px 2px 4px;
+
+}
+
+/* Latar Belakang Gradien Utama */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    padding: 0 50px 0 100px;
+    align-items: center;
+    
+    /* Gradien Merah Khas */
+    background-image: url(comel.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* Header/Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px 20px 100px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 20;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 185px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 30px;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.cart-icon {
+    opacity: 0.8;
+}
+
+/* Konten Teks Kiri */
+.content-left {
+    flex: 0 0 50%;
+    z-index: 10;
+}
+
+.main-title {
+    font-size: 100px;
+    font-weight: 900;
+    line-height: 0.9;
+    margin-bottom: 20px;
+    letter-spacing: -2px;
+}
+
